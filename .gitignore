@@ -1,0 +1,36 @@
+# Environment variables - NEVER commit API keys
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# uv lock (optional - some teams commit this, some don't)
+# uv.lock
+
+# Jupyter checkpoints
+main.ipynb
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
