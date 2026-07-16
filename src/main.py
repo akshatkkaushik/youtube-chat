@@ -4,7 +4,8 @@ from app.chunker import textSplitter
 from app.vector_store import create_retriever, get_context
 from app.generator import generate_response
 
-video_id="AVlww2uJHAc"
+video_id="jmy0LaGET1I" #jmy0LaGET1I
+# AVlww2uJHAc
 transcript=fetchTranscript(video_id)
 chunks=textSplitter(transcript)
 retriever=create_retriever(chunks)
